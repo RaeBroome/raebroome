@@ -44,7 +44,7 @@ Azure · Azure Gov · Azure DevOps · Terraform · PowerShell · C#/.NET · SQL 
 
 ## ⚡ Fun Facts
 - 🎮 Co-founded a gaming software company that released 60+ game titles
-- 🚀 Currently bridging traditional software engineering with cutting-edge AI/ML technologies
+- 🚀 Currently bridging traditional software engineering with AI/ML technologies
 - 🎯 Passionate about mentoring the next generation of technologists
 - 🟡 Pickleball ambassador and enthusiast 
 - 🐱 Cat owner
