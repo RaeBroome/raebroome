@@ -23,7 +23,6 @@
 | [deployment-log-analyzer](https://github.com/RaeBroome/deployment-log-analyzer) | Pulls failures and root causes out of interleaved, multi-thread deployment logs, says what to fix and whether a retry is safe, and saves a JSON report for audit. | Python · Claude API |
 | [ollama-model-comparisons](https://github.com/RaeBroome/ollama-model-comparisons) | Inventories local and newly released Ollama thinking models into one CSV, with a "will it fit" memory check per machine. | Python · Ollama |
 | [computing-history](https://github.com/RaeBroome/computing-history) | Conversational agent built for Microsoft AI Skills Fest that answers questions about the history of computing. | Python · Azure AI Foundry |
-| [adodemo-webapp](https://github.com/RaeBroome/adodemo-webapp) | .NET 8 web API showing registration, login, password reset and token-based authentication, with Swagger docs. | C# · .NET 8 |
 
 ## 🧰 Stack
 Azure · Azure Gov · Azure DevOps · GitHub Actions · Terraform · PowerShell · C#/.NET · SQL Server · Python · Claude · Ollama
